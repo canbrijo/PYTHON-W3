@@ -1,12 +1,12 @@
 def calculate_discount(price, discount_percent):
     """
-    Calculate the final price after applying a discount if discount is >= 30%.
+    Calculate the final price after applying a discount if discount is >= 20%.
     
     :param price: Original price of the item (float)
     :param discount_percent: Discount percentage (float)
     :return: Final price after discount if applicable
     """
-    if discount_percent >= 30:
+    if discount_percent >= 20:
         discount_amount = (discount_percent / 100) * price
         return price - discount_amount
     else:
@@ -21,7 +21,7 @@ try:
     final_price = calculate_discount(original_price, discount_percent)
 
 # The result
-    if discount_percent >= 30:
+    if discount_percent >= 20:
         print(f"The final price after a {discount_percent}% discount is: ${final_price:.2f}")
     else:
         print(f"No discount applied. Original price: ${original_price:.2f}")
